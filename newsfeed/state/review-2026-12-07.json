@@ -1,0 +1,143 @@
+{
+ "date": "2026-12-07",
+ "message_id": "1579423529152290869",
+ "channel_id": "1517909000903987472",
+ "message_ids": [
+  "1579423529152290869"
+ ],
+ "emojis": [
+  "1️⃣",
+  "2️⃣",
+  "3️⃣",
+  "4️⃣",
+  "5️⃣",
+  "⏭"
+ ],
+ "candidates": [
+  {
+   "id": "ea34096ea8",
+   "source": "Auto Messe Web",
+   "weight": 1.2,
+   "url": "https://www.automesseweb.jp/2026/12/07/2014313",
+   "title": "「角目ライトを丸目化」でリアルUS仕様。走行距離15万6000km、15年間乗るシャコタン「インテグラ」",
+   "summary": "あえて4ドアのMTを選んだ元走り屋。仲間と前まわりを交換した「DB8 SiR」の歩み 静岡県のつま恋で行われたオフ会「オフテグラ」で、グリーンのボディに丸目のフロントを組み合わせた4ドアのホンダ・インテグラに出会った。オ [&#8230;] The post 「角目ライトを丸目化」でリアルUS仕様。走行距離15万6000km、15年間乗るシャコタン「インテグラ」 first appeared on AUTO MESSE WEB（オートメッセウェブ）.",
+   "published": "Sun, 06 Dec 2026 22:00:34 +0000",
+   "has_video": false,
+   "image_url": "https://image-automesseweb.com/wp-content/uploads/2026/12/AMW_INTEGRA_06.jpg",
+   "kept": true,
+   "reason": "DB8 SiRのカスタム・旧車オーナー実録でコア層に直撃",
+   "matched": [],
+   "region_hint": "JP",
+   "score": 8,
+   "category": "RETRO",
+   "headline": "15年・15万6000km乗り続けるシャコタンのDB8 SiR",
+   "keywords": [
+    "インテグラ",
+    "DB8 SiR",
+    "旧車カスタム"
+   ],
+   "region": "JP",
+   "video_official": false
+  },
+  {
+   "id": "f05fde5f85",
+   "source": "Auto Messe Web",
+   "weight": 1.2,
+   "url": "https://www.automesseweb.jp/2026/12/07/2009504",
+   "title": "トランク裏にマクレーの直筆サイン入り！ 245台のオペル「マンタ400」約2363万円",
+   "summary": "四駆全盛期にFRで挑んだグループB公認車。英国工房の徹底復元で予想上限を突破 英国バーミンガムの競売にて、1983年式オペル「マンタ400」が11万3625ポンド（約2363万円）で落札された。四駆勢の台頭にあえて後輪駆 [&#8230;] The post トランク裏にマクレーの直筆サイン入り！ 245台のオペル「マンタ400」約2363万円 first appeared on AUTO MESSE WEB（オートメッセウェブ）.",
+   "published": "Sun, 06 Dec 2026 21:00:50 +0000",
+   "has_video": false,
+   "image_url": "https://image-automesseweb.com/wp-content/uploads/2026/11/00_AMW_261116_Opel-Manta-400.jpeg",
+   "kept": true,
+   "reason": "グループBのマンタ400、マクレーサイン付きで旧車層に強い",
+   "matched": [],
+   "region_hint": "WORLD",
+   "score": 8,
+   "category": "RETRO",
+   "headline": "マクレー直筆サイン入りのオペル「マンタアスコナ400」が約2363万円で落札",
+   "keywords": [
+    "オペル マンタ400",
+    "グループB",
+    "旧車"
+   ],
+   "region": "WORLD",
+   "video_official": false
+  },
+  {
+   "id": "7f8c297f3d",
+   "source": "Auto Messe Web",
+   "weight": 1.2,
+   "url": "https://www.automesseweb.jp/2026/12/07/2009354",
+   "title": "打倒フェラーリでフォードと組んだV8！ 初期型デ・トマソ「パンテーラ」約1521万円",
+   "summary": "大型バンパー前のナローボディ。ダラーラ設計と5.8L V8が融合した初期型Pre-L イタリアのスポーツカーらしい流麗なスタイリングに、アメリカ製の大排気量V8エンジンを組み合わせたデ・トマソ「パンテーラ」。1971年に [&#8230;] The post 打倒フェラーリでフォードと組んだV8！ 初期型デ・トマソ「パンテーラ」約1521万円 first appeared on AUTO MESSE WEB（オートメッセウェブ）.",
+   "published": "Mon, 07 Dec 2026 02:30:09 +0000",
+   "has_video": false,
+   "image_url": "https://image-automesseweb.com/wp-content/uploads/2026/11/03_AMW_261115_De-Tomaso-Pantera.jpeg",
+   "kept": true,
+   "reason": "旧車・絶版スポーツカーの相場記事でRETRO層に刺さる",
+   "matched": [],
+   "region_hint": "WORLD",
+   "score": 7,
+   "category": "RETRO",
+   "headline": "初期型デ・トマソ「パンテーラL」Pre-Lが約1521万円で市場に",
+   "keywords": [
+    "デ・トマソ パンテーラ",
+    "旧車",
+    "V8"
+   ],
+   "region": "WORLD",
+   "video_official": false
+  },
+  {
+   "id": "a2fd3ec5d5",
+   "source": "Auto Messe Web",
+   "weight": 1.2,
+   "url": "https://www.automesseweb.jp/2026/12/07/2005228",
+   "title": "赤内装を10年かけDIYでブラウンレザーへ！ 15年愛する1960年式メルセデス「190SL」",
+   "summary": "250SLから乗り換え、各部リクロームやクーラー塗装まで施した極上オープンツーシーター 山梨県南アルプス市のフモット南アルプスで、2025年11月2日に「クラシックカーミーティング in 山梨南アルプス」が開催され、会場 [&#8230;] The post 赤内装を10年かけDIYでブラウンレザーへ！ 15年愛する1960年式メルセデス「190SL」 first appeared on AUTO MESSE WEB（オートメッセウェブ）.",
+   "published": "Sun, 06 Dec 2026 21:30:12 +0000",
+   "has_video": false,
+   "image_url": "https://image-automesseweb.com/wp-content/uploads/2026/11/10_AMW_261106_mercedes_benz_190sl.jpg",
+   "kept": true,
+   "reason": "1960年式190SLの長期オーナー記録、旧車好きに響く",
+   "matched": [],
+   "region_hint": "JP",
+   "score": 7,
+   "category": "RETRO",
+   "headline": "10年かけ内装をDIYで仕上げた1960年式メルセデスベンツ「190SL」",
+   "keywords": [
+    "メルセデス 190SL",
+    "旧車",
+    "DIYカスタム"
+   ],
+   "region": "JP",
+   "video_official": false
+  },
+  {
+   "id": "4ef2940184",
+   "source": "WEB CARTOP",
+   "weight": 1.1,
+   "url": "https://www.webcartop.jp/2026/12/1902104/",
+   "title": "「レヴォーグ レイバック X-BREAK」初披露のサプライズもあった！ 聖地の太田で「スバルファンミーティング」を10年ぶりに開催",
+   "summary": "スバルは群馬製作所本工場で10年ぶりのファンイベントを開催。約900名のスバル従業員がイベントスタッフとして参加するなど、メーカーとファンの距離が近い温かいイベントとなっていた。また、イベント中には「レヴォーグ レイバック X-BREAK（プロトタイプ）」が初公開されるなど、ファン必見のコンテンツも...",
+   "published": "Mon, 07 Dec 2026 07:05:05 +0000",
+   "has_video": false,
+   "image_url": "",
+   "kept": true,
+   "reason": "スバルファンイベント＋レヴォーグ レイバック X-BREAK初公開",
+   "matched": [],
+   "region_hint": "JP",
+   "score": 6,
+   "category": "EVENT",
+   "headline": "スバルファンミーティング2026太田工場で10年ぶりのファンミーティング、レヴォーグ レイバック レヴォーグレイバックレイバックX-BREAKを初披露",
+   "keywords": [
+    "スバル",
+    "レヴォーグ レイバック X-BREAK",
+    "ファンミーティング"
+   ],
+   "region": "JP",
+   "video_official": false
+  }
+ ]
+}
