@@ -1,0 +1,65 @@
+{
+ "date": "2026-12-22",
+ "message_id": "1584782379015344304",
+ "channel_id": "1517909000903987472",
+ "message_ids": [
+  "1584782379015344304"
+ ],
+ "emojis": [
+  "1️⃣",
+  "2️⃣",
+  "⏭"
+ ],
+ "candidates": [
+  {
+   "id": "fba4904a1b",
+   "source": "Auto Messe Web",
+   "weight": 1.2,
+   "url": "https://www.automesseweb.jp/2026/12/22/2013428",
+   "title": "67台だけの4カムオープンが予想に届かず流札！ 約8178万円のポルシェ「356 B」",
+   "summary": "550スパイダー由来の4カムで130馬力。名門で全面レストアされた67台だけのオープン RMサザビーズのミュンヘン競売に、1962年式ポルシェ「356 B カレラ2 2000 GS カブリオレ」が登場した。550スパイダ [&#8230;] The post 67台だけの4カムオープンが予想に届かず流札！ 約8178万円のポルシェ「356 B」 first appeared on AUTO MESSE WEB（オートメッセウェブ）.",
+   "published": "Tue, 22 Dec 2026 02:30:32 +0000",
+   "has_video": false,
+   "image_url": "https://image-automesseweb.com/wp-content/uploads/2026/12/00_AMW_261201_Porsche-356B-Carrera-2-2000GS-Cabriolet.jpeg",
+   "kept": true,
+   "reason": "67台限定の希少ポルシェ旧車オークションで旧車ファンに刺さる",
+   "matched": [],
+   "region_hint": "JP",
+   "score": 8,
+   "category": "RETRO",
+   "headline": "67台限定、ポルシェ356 B カレラ2 2000 GS カブリオレが競売で流札",
+   "keywords": [
+    "ポルシェ356",
+    "旧車オークション",
+    "4カム"
+   ],
+   "region": "WORLD",
+   "video_official": false
+  },
+  {
+   "id": "47eda5ade8",
+   "source": "Auto Messe Web",
+   "weight": 1.2,
+   "url": "https://www.automesseweb.jp/2026/12/22/2019943",
+   "title": "クリスマスのファミマにハチロクが並ぶ！ 1/64で光る京商トヨタ「カローラレビン」",
+   "summary": "AE86専門店が協力した読み応えの小冊子付き。後期3ドアGT-APEXを精巧に再現 京商はミニカーと小冊子を組み合わせた「KYOSHO MINI CAR &#38; BOOK」の第27弾として、トヨタ「カローラレビン」を [&#8230;] The post クリスマスのファミマにハチロクが並ぶ！ 1/64で光る京商トヨタ「カローラレビン」 first appeared on AUTO MESSE WEB（オートメッセウェブ）.",
+   "published": "Mon, 21 Dec 2026 23:00:29 +0000",
+   "has_video": false,
+   "image_url": "https://image-automesseweb.com/wp-content/uploads/2026/12/01_AMW_261218_kyosho_toyota_ae86.jpeg",
+   "kept": true,
+   "reason": "AE86カローラレビンの京商ミニカーでハチロクファンが反応する",
+   "matched": [],
+   "region_hint": "JP",
+   "score": 6,
+   "category": "RETRO",
+   "headline": "京商がファミマ限定でトヨタ「カローラレビン」後期3ドアGT-APEXを1/64で発売",
+   "keywords": [
+    "カローラレビン",
+    "AE86",
+    "京商"
+   ],
+   "region": "JP",
+   "video_official": false
+  }
+ ]
+}
