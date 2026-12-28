@@ -1,0 +1,117 @@
+{
+ "date": "2026-12-28",
+ "message_id": "1587054786686091327",
+ "channel_id": "1517909000903987472",
+ "message_ids": [
+  "1587054786686091327"
+ ],
+ "emojis": [
+  "1️⃣",
+  "2️⃣",
+  "3️⃣",
+  "4️⃣",
+  "⏭"
+ ],
+ "candidates": [
+  {
+   "id": "65694caf5a",
+   "source": "Auto Messe Web",
+   "weight": 1.2,
+   "url": "https://www.automesseweb.jp/2026/12/28/2022227",
+   "title": "雨さん本人がクラッチをかき集め公認！ 中学生から憧れた「風林火山号」を再現したFC3S",
+   "summary": "本家からお墨付きを得た情熱。伝説を令和へ繋ぐ1台 群馬県で開催された「榛名ロータリーミーティング」の会場で、かつて筑波サーキットを沸かせたRE雨宮「風林火山号」のレプリカを発見した。中学生のころにビデオで見て一目惚れした [&#8230;] The post 雨さん本人がクラッチをかき集め公認！ 中学生から憧れた「風林火山号」を再現したFC3S first appeared on AUTO MESSE WEB（オートメッセウェブ）.",
+   "published": "Sun, 27 Dec 2026 22:00:59 +0000",
+   "has_video": false,
+   "image_url": "https://image-automesseweb.com/wp-content/uploads/2026/12/01_AMW_261225_mazda_rx7_fc3s.jpg",
+   "kept": true,
+   "reason": "RE雨宮・風林火山号レプリカFC3Sは旧車カスタム層に直撃",
+   "matched": [],
+   "region_hint": "JP",
+   "score": 9,
+   "category": "RETRO",
+   "headline": "RE雨宮「風林火山号」を再現したFC3Sが公認を取得",
+   "keywords": [
+    "FC3S",
+    "RE雨宮",
+    "風林火山号"
+   ],
+   "region": "JP",
+   "video_official": false
+  },
+  {
+   "id": "7ccd38d8cc",
+   "source": "Auto Messe Web",
+   "weight": 1.2,
+   "url": "https://www.automesseweb.jp/2026/12/28/2021932",
+   "title": "長谷見昌弘が仕上げたデモカーを一般オーナーが即決！ 機能美を貫いた日産「フェアレディZ」",
+   "summary": "名手の思想が息づく1台。日常を駆けた特別なZ33 ラリーカーの「240Z」やレーシングカーの「Z432」など、歴代のスポーツモデルとともに歩んできたハセミモータースポーツ代表・長谷見昌弘氏。同氏が軽快な走りと自然な佇まい [&#8230;] The post 長谷見昌弘が仕上げたデモカーを一般オーナーが即決！ 機能美を貫いた日産「フェアレディZ」 first appeared on AUTO MESSE WEB（オートメッセウェブ）.",
+   "published": "Mon, 28 Dec 2026 09:30:14 +0000",
+   "has_video": false,
+   "image_url": "https://image-automesseweb.com/wp-content/uploads/2026/12/02_AMW_261223_nissan_fairladyz_z33_hasemi.jpg",
+   "kept": true,
+   "reason": "長谷見昌弘×Z33という旧車・著名チューナー案件",
+   "matched": [],
+   "region_hint": "JP",
+   "score": 8,
+   "category": "RETRO",
+   "headline": "長谷見昌弘が仕上げたZ33を一般オーナーが即決購入",
+   "keywords": [
+    "フェアレディZ",
+    "Z33",
+    "ハセミモータースポーツ"
+   ],
+   "region": "JP",
+   "video_official": false
+  },
+  {
+   "id": "a7e43d4ddf",
+   "source": "Auto Messe Web",
+   "weight": 1.2,
+   "url": "https://www.automesseweb.jp/2026/12/28/2011511",
+   "title": "約1706万円かけたのに半値の約888万円？ L28換装のダットサン「260Z」",
+   "summary": "15年眠っていた輸出仕様をファストロード化。投じた費用の半値で売りに出された初代Z 英国の競売会社アイコニック・オークショニアーズが開催した「The Classic Sale at the NEC Classic Mot [&#8230;] The post 約1706万円かけたのに半値の約888万円？ L28換装のダットサン「260Z」 first appeared on AUTO MESSE WEB（オートメッセウェブ）.",
+   "published": "Mon, 28 Dec 2026 02:30:36 +0000",
+   "has_video": false,
+   "image_url": "https://image-automesseweb.com/wp-content/uploads/2026/11/00_AMW_261125_Datsun-260Z-Bespoke.jpeg",
+   "kept": true,
+   "reason": "旧車オークション×L28換装260Zは旧車層に刺さる",
+   "matched": [],
+   "region_hint": "WORLD",
+   "score": 8,
+   "category": "RETRO",
+   "headline": "L28換装のダットサン「260Z」が落札額888万円に",
+   "keywords": [
+    "ダットサン",
+    "260Z",
+    "旧車オークション"
+   ],
+   "region": "WORLD",
+   "video_official": false
+  },
+  {
+   "id": "ed491be377",
+   "source": "WEB CARTOP",
+   "weight": 1.1,
+   "url": "https://www.webcartop.jp/2026/12/1907723/",
+   "title": "「日本GPのR382を思い出した」黒沢元治が車重2.4トンの新型BMW M5を大絶賛！ 重さを完全に消し去った電動化時代の“お手本”【ガンさんこと黒沢元治のDPQ：BMW M5編】",
+   "summary": "BMWの高性能セダンであるM5が日本デビューをした際、黒沢元治さんに試乗していもらいました。黒沢さんは、プラグインハイブリッド搭載で車両重量は2400kgに達したことを危惧していましたが、727馬力・1000Nmという圧倒的な動力性能と高いボディ剛性で重さというネガを完全に払拭していると評価。日本の...",
+   "published": "Sun, 27 Dec 2026 21:30:15 +0000",
+   "has_video": false,
+   "image_url": "",
+   "kept": true,
+   "reason": "黒沢元治×新型BMW M5試乗は走り好き層に響く",
+   "matched": [],
+   "region_hint": "JP",
+   "score": 7,
+   "category": "DEBUT",
+   "headline": "黒沢元治が新型BMW M5を試乗、重さを消した走りを評価",
+   "keywords": [
+    "BMW M5",
+    "黒沢元治",
+    "PHEV"
+   ],
+   "region": "JP",
+   "video_official": false
+  }
+ ]
+}
