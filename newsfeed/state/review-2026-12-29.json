@@ -1,0 +1,91 @@
+{
+ "date": "2026-12-29",
+ "message_id": "1587313625918480446",
+ "channel_id": "1517909000903987472",
+ "message_ids": [
+  "1587313625918480446"
+ ],
+ "emojis": [
+  "1️⃣",
+  "2️⃣",
+  "3️⃣",
+  "⏭"
+ ],
+ "candidates": [
+  {
+   "id": "8ef4625f86",
+   "source": "Auto Messe Web",
+   "weight": 1.2,
+   "url": "https://www.automesseweb.jp/2026/12/29/2011567",
+   "title": "走行距離不明でも予想超え約772万円！ 希少MTの三菱「パジェロ エボリューション」",
+   "summary": "競技規定に合わせて足まわりを専用開発。ダカールを制したホモロゲ車が約772万円 ダカールラリー参戦のホモロゲーションモデルとして生産された三菱「パジェロ エボリューション」。英国アイコニック・オークショニアーズの競売に、 [&#8230;] The post 走行距離不明でも予想超え約772万円！ 希少MTの三菱「パジェロ エボリューション」 first appeared on AUTO MESSE WEB（オートメッセウェブ）.",
+   "published": "Tue, 29 Dec 2026 02:30:02 +0000",
+   "has_video": false,
+   "image_url": "https://image-automesseweb.com/wp-content/uploads/2026/11/00_AMW_261125_Mitsubushi-Pajero-Evolution.jpeg",
+   "kept": true,
+   "reason": "ダカールホモロゲ旧車の高額落札は旧車好きに刺さる",
+   "matched": [],
+   "region_hint": "WORLD",
+   "score": 8,
+   "category": "RETRO",
+   "headline": "希少MTのパジェロ エボリューションが約772万円で落札",
+   "keywords": [
+    "パジェロ エボリューション",
+    "旧車",
+    "オークション"
+   ],
+   "region": "WORLD",
+   "video_official": false
+  },
+  {
+   "id": "4f3bc7f404",
+   "source": "Auto Messe Web",
+   "weight": 1.2,
+   "url": "https://www.automesseweb.jp/2026/12/29/2020153",
+   "title": "ロータス「エスプリ」が黒×金で復活！ 1130kgのフルカーボン＆5速MT車が完成",
+   "summary": "英国「エンコア・シリーズ1」は初年度完売。406馬力V8を積む世界限定50台 英国のビスポーク自動車メーカー、エンコア・デザインは2026年12月17日、ロータス「エスプリ」を現代技術で再構築した世界限定50台の「エンコ [&#8230;] The post ロータス「エスプリ」が黒×金で復活！ 1130kgのフルカーボン＆5速MT車が完成 first appeared on AUTO MESSE WEB（オートメッセウェブ）.",
+   "published": "Mon, 28 Dec 2026 22:00:39 +0000",
+   "has_video": false,
+   "image_url": "https://image-automesseweb.com/wp-content/uploads/2026/12/02_AMW_261220_Encor_Series_1.jpeg",
+   "kept": true,
+   "reason": "エスプリ復活×5速MT×限定50台は旧車・スポーツカー層に強く刺さる",
+   "matched": [],
+   "region_hint": "WORLD",
+   "score": 8,
+   "category": "DEBUT",
+   "headline": "ロータス「エスプリ」が5速MTのフルカーボン車として世界限定50台で復活",
+   "keywords": [
+    "エスプリ",
+    "ロータス",
+    "限定車"
+   ],
+   "region": "WORLD",
+   "video_official": false
+  },
+  {
+   "id": "cae6dd3a97",
+   "source": "Auto Messe Web",
+   "weight": 1.2,
+   "url": "https://www.automesseweb.jp/2026/12/29/2021896",
+   "title": "S30でレースを戦った男の思い入れを託した！ 三角形に盛り上がるZ33の懐かしボンネット",
+   "summary": "名門レーシングファクトリーが選んだ、公道で楽しむ流儀 多くのアフターパーツメーカーが開発へ取り組んだ日産「フェアレディZ」。スーパー耐久などで活躍してきたテクノファーストもそのひとつだった。代表の尾崎智史氏がかつてチュー [&#8230;] The post S30でレースを戦った男の思い入れを託した！ 三角形に盛り上がるZ33の懐かしボンネット first appeared on AUTO MESSE WEB（オートメッセウェブ）.",
+   "published": "Mon, 28 Dec 2026 23:00:25 +0000",
+   "has_video": false,
+   "image_url": "https://image-automesseweb.com/wp-content/uploads/2026/12/01_AMW_261223_nissan_fairladyz_z33_technofirst-1200x800.jpg",
+   "kept": true,
+   "reason": "Z33向けレース経験者監修のボンネットはパーツ好きに響く",
+   "matched": [],
+   "region_hint": "JP",
+   "score": 7,
+   "category": "PARTS",
+   "headline": "テクノファーストがZ33用の懐かしボンネットを公道向けに製品化",
+   "keywords": [
+    "Z33",
+    "フェアレディZ",
+    "カスタムパーツ"
+   ],
+   "region": "JP",
+   "video_official": false
+  }
+ ]
+}
